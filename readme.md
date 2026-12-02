@@ -382,6 +382,7 @@ Ideal for developers, teams, researchers, and tech enthusiasts looking to levera
 - **[HackerOne Code](https://www.hackerone.com/product/code)**: Combines AI and human expertise for code security, offering context-aware vulnerability detection, triage, and remediation tailored for AI-generated and human-written code.
 - **[Endor Labs AI Code Security](https://www.endorlabs.com/ai-code-security-review)**: AI-driven code review platform that analyzes every pull request for security risks, architectural changes, and business logic vulnerabilities, with actionable insights and context.
 - **[Code Intelligence CI Fuzz](https://www.code-intelligence.com/)**: AI-automated fuzz testing tool for C/C++ and other languages, enabling developers to find and fix critical bugs and vulnerabilities early in the development process.
+- **[SoloKnuckle](https://github.com/z99wE/soloknuckle)**: Open-source CLI and MCP server that runs production-hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships.
 
 ---
 
