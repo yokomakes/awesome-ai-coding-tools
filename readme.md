@@ -155,6 +155,7 @@ Ideal for developers, teams, researchers, and tech enthusiasts looking to levera
 - **[Veracode](https://www.veracode.com/)**: AI-driven application security platform with static and dynamic analysis capabilities.
 
 ---
+- **[AI Code Detector](https://ai-code-detector.com/for-teachers)**: Batch-detects AI-generated code with per-file AI-likelihood scores and exportable PDF/CSV reports; free single-file screening, Pro for batch ZIP scans — built for teachers reviewing student submissions.
 
 ## 📦 LLM Code Models
 - **[Salesforce CodeGen](https://github.com/salesforce/CodeGen)**: Open-source LLM for generating high-quality code.
