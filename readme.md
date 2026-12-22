@@ -396,6 +396,7 @@ Ideal for developers, teams, researchers, and tech enthusiasts looking to levera
 - **[Supabase AI](https://supabase.com/ai)**: AI features for database schema generation, query optimization, and API development assistance.
 - **[Hasura](https://hasura.io/)**: GraphQL API platform with AI-powered query optimization and schema management.
 - **[Retool AI](https://retool.com/ai)**: AI-powered internal tool builder with natural language interface for creating business applications.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) – MIT-licensed, self-hosted AI API gateway written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 
 ---
 
