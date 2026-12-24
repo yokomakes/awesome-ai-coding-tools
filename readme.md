@@ -126,6 +126,7 @@ Ideal for developers, teams, researchers, and tech enthusiasts looking to levera
 - **[Blinky Debugging Agent](https://github.com/seahyinghang8/blinky)**: AI agent for debugging and navigating code issues.
 - **[16x Prompt](https://prompt.16x.engineer/)**: AI tool for enhanced code search and prompt-based navigation.
 - **[Pieces.app](https://pieces.app/)**: AI-powered code snippet management and sharing.
+- **[ClickHouse Loom](https://github.com/ClickHouse/loom)**: Self-hosted context plane for coding agents combining shared team memory, a code index, cited docs, and run/PR history on ClickHouse or chDB embedded Keeper (`clickhouse-loom-lite` without Docker), flagging stale lessons when linked code changes.
 
 ---
 
